@@ -120,7 +120,9 @@ $shortcutPath = Join-Path $ProfileDirectory 'Cosmoteer Mods RU.lnk'
 $shortcut = $shell.CreateShortcut($shortcutPath)
 $shortcut.TargetPath = $gameExe.FullName
 $shortcut.WorkingDirectory = $gameExe.DirectoryName
-$shortcut.Arguments = "--no-steam --rootsavepath `"$ProfileDirectory`" --rootcachepath `"$cacheDirectory`""
+$steamArgs = '--rootsavepath "{0}" --rootcachepath "{1}"' -f $ProfileDirectory, $cacheDirectory
+$steamArgs | Set-Content -LiteralPath (Join-Path $ProfileDirectory 'Steam Launch Options.txt') -Encoding utf8NoBOM
+$shortcut.Arguments = "--no-steam $steamArgs"
 $shortcut.IconLocation = "$($gameExe.FullName),0"
 $shortcut.Save()
 Write-Output $shortcutPath
