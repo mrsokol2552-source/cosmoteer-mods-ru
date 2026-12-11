@@ -1,0 +1,8 @@
+ID = zzz_mrsokol2552.cosmoteer_mods_ru
+Name = "Русский перевод модов Cosmoteer"
+Version = 1.0.0
+CompatibleGameVersions = ["0.30.5a"]
+ModifiesGameplay = false
+Author = "mrsokol2552-source"
+Description = "Дополняет русский перевод Galactic Allegiance и переводит детали из нескольких модов Workshop. Оригинальные моды устанавливаются отдельно."
+StringsFolder = "strings"

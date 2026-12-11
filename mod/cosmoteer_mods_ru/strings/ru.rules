@@ -1,0 +1,191 @@
+// Galactic Allegiance — дополнение к словарю оригинала.
+Inputs
+{
+    PartToggles
+    {
+        shield_radius_50 = "Радиус щита: 50"
+        shield_radius_100 = "Радиус щита: 100"
+        shield_radius_150 = "Радиус щита: 150"
+        shield_radius_200 = "Радиус щита: 200"
+        shield_radius_250 = "Радиус щита: 250"
+        rocket_type_he = "Тип ракеты: фугасная"
+        rocket_type_torp = "Тип ракеты: торпеда"
+        rocket_type_micro = "Тип ракеты: микроракета"
+        rocket_type_FTL = "Тип ракеты: сверхсветовая торпеда"
+    }
+}
+
+PartToggles
+{
+    ShieldRadius50 = "Радиус щита: 50"
+    ShieldRadius100 = "Радиус щита: 100"
+    ShieldRadius150 = "Радиус щита: 150"
+    ShieldRadius200 = "Радиус щита: 200"
+    ShieldRadius250 = "Радиус щита: 250"
+    RocketType_HE = "Тип ракеты: фугасная"
+    RocketType_Torp = "Тип ракеты: торпеда"
+    RocketType_micro = "Тип ракеты: микроракета"
+    RocketType_FTL = "Тип ракеты: сверхсветовая торпеда"
+}
+
+Resource
+{
+    Rocket = "Деталь ракеты"
+    RocketPlural = "Детали ракет"
+    RocketDesc = "Детали для ракетных шахт и пусковых установок. Дешевле деталей обычных ракет."
+    BBox = "Патронный короб"
+    BBoxPlural = "Патронные короба"
+    BBoxDesc = "Хранит ленты с патронами для лёгкого стрелкового вооружения. В коробе 60 патронов."
+}
+
+Stats
+{
+    BulletVolleyFmt = "<white>Патронов в очереди:</white> <good>{0}</good> <gray>на очередь</gray>"
+}
+
+StatCategories
+{
+    AssaultCannon = "Выстрел штурмовой пушки"
+    MicroRocket = "Микроракета"
+    RocketHE = "Фугасная ракета"
+    Torpedo = "Истребительная торпеда"
+}
+
+Parts
+{
+    // Galactic Allegiance
+    AssaultCannon = "Штурмовая пушка"
+    AssaultCannonIcon = &AssaultCannon
+    AssaultCannonDesc = "Неподвижное орудие. Стреляет мощными плазменными зарядами, поражающими цели по площади. Стреляет медленно, но с постоянным темпом."
+
+    FactoryLightAmmo = "Завод патронных коробов"
+    FactoryLightAmmoIcon = "Патронные короба"
+    FactoryLightAmmoDesc = "Перерабатывает железо в патронные короба для лёгкого стрелкового вооружения."
+
+    LightGunTurret = "Лёгкая орудийная башня"
+    LightGunTurretIcon = &LightGunTurret
+    LightGunTurretDesc = "Башня с лёгким орудием, питающимся из патронных коробов. В каждый короб помещается 80 патронов. Орудие можно настроить на перехват ракет и снарядов."
+
+    PlasmaThrusterScoreSmall = "Малый ядерный плазменный двигатель"
+    PlasmaThrusterScoreSmallIcon = "Малый плазм. двигатель"
+    PlasmaThrusterScoreSmallDesc = "Ядерные плазменные двигатели развивают большую тягу, но расходуют много топлива. Из-за габаритов двигателям этого класса машинное отделение не может подавать энергию или усиливать их тягу."
+
+    RocketFactory = "Ракетный завод"
+    RocketFactoryIcon = &RocketFactory
+    RocketFactoryDesc = "Изготавливает ракеты для пусковых установок. Расходует железо и серу."
+
+    RocketSilo = "Ракетная шахта"
+    RocketSiloIcon = &RocketSilo
+    RocketSiloDesc = "Малая шахта для пуска фугасных ракет и истребительных торпед. Подходит для истребителей."
+
+    RocketSiloHeavy = "Тяжёлая ракетная шахта"
+    RocketSiloHeavyIcon = &RocketSiloHeavy
+    RocketSiloHeavyDesc = "Вмещает больше боеприпасов. Запускает фугасные ракеты, истребительные торпеды и микроракеты."
+
+    RocketTurretSmall = "Малая ракетная башня"
+    RocketTurretSmallIcon = "Ракетная башня"
+    RocketTurretSmallDesc = "Палубная башня для пуска фугасных ракет и микроракет."
+
+    RocketTurretMedium = "Тяжёлая ракетная башня"
+    RocketTurretMediumIcon = &RocketTurretMedium
+    RocketTurretMediumDesc = "Увеличенная палубная ракетная башня. Запускает фугасные ракеты, торпеды и микроракеты."
+
+    ShieldCoreSmall = "Ядро щита"
+    ShieldCoreSmallIcon = &ShieldCoreSmall
+    ShieldCoreSmallDesc = "Создаёт большой сферический щит, прикрывающий весь корабль. Уязвим к шокерам и ЭМИ-ракетам. Ядро мощно взрывается при разрушении. На корабль можно установить только одно ядро."
+
+    TurretCapital = "Тяжёлая лазерная башня"
+    TurretCapitalIcon = "Тяжёлая лаз. башня"
+    TurretCapitalDesc = "Огромная палубная башня с двумя стволами. Стреляет точными и мощными лазерными импульсами."
+
+    // Super Battleship Main Gun Mod
+    TwinCannon381B = "Двухорудийная башня 381 мм (тип B)"
+    TwinCannon381BIcon = "2×381 мм"
+    TwinCannon381BDesc = "Двухорудийная башня главного калибра линкора. Калибр 381 мм."
+    TwinCannonB = "Двухорудийная башня 510 мм (тип B)"
+    TwinCannonBIcon = "2×510 мм"
+    TwinCannonBDesc = "Двухорудийная башня главного калибра линкора. Калибр 510 мм."
+    TripleCannonB = "Трёхорудийная башня 460 мм (тип B)"
+    TripleCannonBIcon = "3×460 мм"
+    TripleCannonBDesc = "Трёхорудийная башня главного калибра линкора. Калибр 460 мм."
+    QuadraCannonB = "Четырёхорудийная башня 431 мм (тип B)"
+    QuadraCannonBIcon = "4×431 мм"
+    QuadraCannonBDesc = "Четырёхорудийная башня главного калибра линкора. Калибр 431 мм."
+
+    // Balanced Sensor Arrays
+    SensorArrayRustyS = "Малая сенсорная матрица"
+    SensorArrayRustySIcon = "Малый сенсор"
+    SensorArrayRustySDesc = "Увеличивает радиус действия радара.\nЭффект нескольких сенсорных матриц не суммируется."
+    SensorArrayRustyM = "Средняя сенсорная матрица"
+    SensorArrayRustyMIcon = "Средний сенсор"
+    SensorArrayRustyMDesc = &SensorArrayRustySDesc
+    SensorArrayRustyL = "Большая сенсорная матрица"
+    SensorArrayRustyLIcon = "Большой сенсор"
+    SensorArrayRustyLDesc = &SensorArrayRustySDesc
+    SensorArrayRustyH = "Огромная сенсорная матрица"
+    SensorArrayRustyHIcon = "Огромный сенсор"
+    SensorArrayRustyHDesc = &SensorArrayRustySDesc
+
+    // Diagonal Cockpits. В DiagonControlRoomTiny сохранено написание ключа автора.
+    ControlRoomTiny = "Малая кабина пилотов"
+    ControlRoomTinyIcon = &ControlRoomTiny
+    DiagonControlRoomTiny = "Малая диагональная кабина"
+    DiagonalControlRoomTinyIcon = &DiagonControlRoomTiny
+    DiagonalControlRoomTinyDesc = "Тесная кабина управления. Позволяет управлять полётом и огнём орудий, добавляя <good>+25<image name='command_points' colored='true'/></good> очков командования. Кораблём невозможно управлять, если его системы требуют больше очков командования, чем доступно."
+    DiagonalControlRoomSmall = "Диагональная кабина пилотов"
+    DiagonalControlRoomSmallIcon = &DiagonalControlRoomSmall
+    DiagonalControlRoomSmallDesc = "Позволяет управлять полётом и огнём орудий, добавляя <good>+50<image name='command_points' colored='true'/></good> очков командования. Кораблём невозможно управлять, если его системы требуют больше очков командования, чем доступно."
+    DiagonalControlRoomMed = "Диагональный пост управления"
+    DiagonalControlRoomMedIcon = &DiagonalControlRoomMed
+    DiagonalControlRoomMedDesc = "Позволяет управлять полётом и огнём орудий, добавляя <good>+250<image name='command_points' colored='true'/></good> очков командования. Кораблём невозможно управлять, если его системы требуют больше очков командования, чем доступно."
+    DiagonalControlRoomLarge = "Диагональный мостик"
+    DiagonalControlRoomLargeIcon = &DiagonalControlRoomLarge
+    DiagonalControlRoomLargeDesc = "Позволяет управлять полётом и огнём орудий, добавляя <good>+1000<image name='command_points' colored='true'/></good> очков командования. Кораблём невозможно управлять, если его системы требуют больше очков командования, чем доступно."
+
+    // Basic Power Storages
+    PowerStorage_Rusty_T = "Встроенный силовой накопитель"
+    PowerStorageIcon_Rusty_T = "Накопитель\n(в полу)"
+    PowerStorageDesc_Rusty_T = "Хранит плазменные батареи в отсеках под полом коридора.\nЭкипаж может пройти через отсек, но движется по нему немного медленнее.\nИз узкого отсека можно брать не больше двух батарей за раз.\n<red>Нельзя</red> размещать рядом с другими <yellow>встроенными накопителями</yellow>."
+    PowerStorage_Rusty_S = "Малый силовой накопитель"
+    PowerStorageIcon_Rusty_S = "Накопитель\n(малый)"
+    PowerStorageDesc_Rusty_S = "Хранит небольшой запас плазменных батарей для питания ближайших систем корабля.\nЭта модель дешевле современных накопителей и не поддерживает разгон.\nЭкипаж может забирать за раз от одной батареи до целого ряда."
+    PowerStorage_Rusty_M = "Средний силовой накопитель"
+    PowerStorageIcon_Rusty_M = "Накопитель\n(средний)"
+    PowerStorageDesc_Rusty_M = "Хранит средний запас плазменных батарей для питания ближайших систем корабля.\nЭта модель дешевле современных накопителей и не поддерживает разгон.\nЭкипаж может забирать за раз от одной батареи до целого ряда."
+    PowerStorage_Rusty_L = "Большой силовой накопитель"
+    PowerStorageIcon_Rusty_L = "Накопитель\n(большой)"
+    PowerStorageDesc_Rusty_L = "Хранит большой запас плазменных батарей для питания ближайших систем корабля.\nЭта модель дешевле современных накопителей и не поддерживает разгон.\nЭкипаж может забирать за раз от одной батареи до целого ряда."
+
+    // Chaingun Corners & Crossings
+    ChaingunMagazineCorner = "Боекомплект МАП\n(угол)"
+    ChaingunMagazineCornerIcon = &ChaingunMagazineCorner
+    ChaingunMagazineCornerDesc = "Дополнительный магазин для МАП, увеличивающий скорострельность и длительность очереди.\nПоворачивает ленту подачи на 90 градусов."
+    ChaingunMagazineCrossover = "Боекомплект МАП\n(переход)"
+    ChaingunMagazineCrossoverIcon = &ChaingunMagazineCrossover
+    ChaingunMagazineCrossoverDesc = "Дополнительный магазин для МАП, увеличивающий скорострельность и длительность очереди.\nЭкипаж может пересекать ленту подачи."
+    ChaingunMagazinePipeover = "Боекомплект МАП\n(тепловая труба)"
+    ChaingunMagazinePipeoverIcon = &ChaingunMagazinePipeover
+    ChaingunMagazinePipeoverDesc = "Дополнительный магазин для МАП, увеличивающий скорострельность и длительность очереди.\nСоединяет термальную сеть по обе стороны ленты подачи."
+    AmmoBin_2x2 = "Отсек боеприпасов"
+    AmmoBin_2x2Icon = &AmmoBin_2x2
+    AmmoBin_2x2Desc = "Усиленный склад боеприпасов. Поддерживает автоматическую выдачу через усовершенствованные ленты подачи. Экипаж не может попасть в отсек через крышу."
+
+    // Adaptive Heat Exchanger
+    HeatExchangerAdp = "Адаптивный теплообменник"
+    HeatExchangerAdpIcon = "Теплообменник\n(адаптивный)"
+    HeatExchangerAdpDesc = "Отводит тепло от корпуса в подключённую термальную сеть и выделяет немного избыточного тепла.\n<red>Нельзя размещать ближе двух клеток</red> к другому адаптивному теплообменнику.\nПодключается к сети с любой из четырёх сторон."
+    HeatExchangerExt = "Адаптивный теплообменник (увеличенный радиус)"
+    HeatExchangerExtIcon = "Теплообменник\n(увел. радиус)"
+    HeatExchangerExtDesc = "Отводит тепло от корпуса в подключённую термальную сеть и выделяет немного избыточного тепла.\n<red>Нельзя размещать ближе четырёх клеток</red> к другому адаптивному теплообменнику.\nПодключается к сети с любой из четырёх сторон.\nУлучшенные материалы увеличивают дальность теплообмена."
+
+    // Diagonal Thrusters
+    DiagonalThrusterPlus = "Огромный диагональный двигатель"
+    DiagonalThrusterPlusIcon = "Огромный диаг. двигатель"
+    DiagonalThrusterPlusDesc = &DiagonalThrusterPlus
+    DiagonalLargeThruster = "Большой диагональный двигатель"
+    DiagonalLargeThrusterIcon = "Большой диаг. двигатель"
+    DiagonalLargeThrusterDesc = &DiagonalLargeThruster
+    DiagonalMRTNozzleModule = "Диагональное сопло МРД"
+    DiagonalMRTNozzleModuleIcon = &DiagonalMRTNozzleModule
+    DiagonalMRTNozzleModuleDesc = &DiagonalMRTNozzleModule
+}
